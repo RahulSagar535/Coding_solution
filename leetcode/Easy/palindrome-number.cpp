@@ -4,11 +4,12 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/palindrome-number/
-// Solved on: 2026-12-21T15:19:08.118Z
+// Solved on: 2026-12-21T15:22:24.110Z
 
 class Solution {
 public:
     bool isPalindrome(int x) {
+        if(x<0) return false;
         int original=x;
         long long rev=0;
         while(x>0){
