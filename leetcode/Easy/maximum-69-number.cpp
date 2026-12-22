@@ -4,30 +4,28 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/maximum-69-number/
-// Solved on: 2026-12-22T09:49:56.442Z
+// Solved on: 2026-12-22T09:58:28.442Z
 
 class Solution {
 public:
-    int maximum69Number(int num) {
-        string s = to_string(num);
-        reverse(s.begin(), s.end());
+    int maximum69Number (int num) {
+        string s=to_string(num);
+        reverse(s.begin(),s.end());
 
-        int x = stoi(s);
-        int rev = 0;
-        bool changed = false;
+        int n=stoi(s);
+        int changed=false;
+        int rev=0;
 
-        while(x > 0) {
-            int digit = x % 10;
-
-            if(digit == 6 && !changed) {
-                digit = 9;
-                changed = true;
+        while(n>0){
+            int digit=n%10;
+            if(!changed && digit==6){
+                digit=9;
+                changed=true;
             }
-
-            rev = rev * 10 + digit;
-            x /= 10;
+            rev=rev*10+digit;
+            n/=10;
         }
-
         return rev;
+
     }
 };
