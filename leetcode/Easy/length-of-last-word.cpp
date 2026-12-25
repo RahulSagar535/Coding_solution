@@ -4,18 +4,15 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/length-of-last-word/
-// Solved on: 2026-12-25T10:31:47.534Z
+// Solved on: 2026-12-25T10:41:25.666Z
 
 class Solution {
 public:
     int lengthOfLastWord(string s) {
-            stringstream x(s);
-            string word;
-            string lastword;
-
-            while(x >> word){
-                lastword=word;
-            }
-        return lastword.length();
+        stringstream ss(s);
+        string word;
+        while(ss>>word){
+        }
+        return word.size();
     }
 };
