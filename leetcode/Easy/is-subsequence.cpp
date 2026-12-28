@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/is-subsequence/
-// Solved on: 2026-12-28T11:44:04.508Z
+// Solved on: 2026-12-28T11:56:50.480Z
 
 class Solution {
 public:
